@@ -22,6 +22,49 @@ Target aesthetic:
 
 If reference images are unavailable in the current task, ask the user to attach them again. Never claim to have inspected images that are not accessible.
 
+## Reference-specific visual rules (five supplied frames)
+
+Treat the five supplied screenshots as a coherent style pack. The screenshots include phone-player controls and black letterboxing; ignore all interface chrome and analyze only the actual video frame. The reference pack establishes these recurring traits:
+
+### 1. Nighttime voxel megacity and speed-ramp fly-through
+- Build a dense skyline of tall, narrow block-built towers with varied silhouettes, dark red/brown/charcoal facades, and many small warm illuminated windows.
+- Keep a deep saturated navy-blue night sky. Use a central avenue or canyon between buildings to create strong one-point perspective and a clear vanishing point.
+- For a high-speed transition, move the camera forward down the avenue and add controlled radial/motion blur toward the frame edges while keeping the vanishing point readable. Blur should be a deliberate short transition, not the whole edit.
+- Large block-built title lettering may sit behind/in front of the skyline, but only add words when the user supplies or approves the exact text. Ensure letters are physically built from voxel blocks and remain legible.
+
+### 2. Dramatic fire scene with a central hero
+- Use a symmetrical or near-symmetrical city street composition, with a large dark facade or billboard behind the main character.
+- Fire should illuminate nearby walls, windows, pavement, vehicles, and smoke with intense amber/orange light. Add floating embers and subtle heat haze; keep the fire readable as a voxel effect rather than a flat orange overlay.
+- Place the Minecraft character near the center of the road as a clear focal point. Use a low or eye-level camera, strong leading lines from road markings, and warm reflections on the pavement.
+- If a title is requested, construct chunky pixel/voxel lettering with consistent block depth and orange emissive accents. Do not invent dramatic words such as the screenshot's title.
+
+### 3. Emergency-response tracking shot
+- Use a recognizable block-built fire engine with a strong red-and-white body, large dark wheels, visible cab, windows, and emergency-light accents.
+- Stage the vehicle in a believable city street with tall buildings and lit windows. Include a firefighter/responder character in a high-visibility yellow turnout outfit when the story calls for one.
+- Favor a side-on or three-quarter tracking camera that moves with the vehicle. Keep the vehicle and character readable while the background carries mild directional motion blur.
+- Use red emergency reflections on nearby surfaces, balanced by cool blue night ambience and warm building windows. Keep the action understandable; do not clutter the frame with unnecessary effects.
+
+### 4. Warm outdoor café / street-life scene
+- Create a grounded pedestrian plaza or sidewalk café at night, with a broad tiled/paved foreground, tables and chairs, a bright glass storefront, and a striped awning or canopy.
+- Use warm interior lighting spilling through large windows against dark blue-black surrounding buildings. Add small planters, lamps, distant pedestrians, and restrained signage to give depth without stealing focus.
+- Stage characters seated across a table in a medium-wide composition. Preserve classic Minecraft block proportions, square heads, cuboid limbs, and recognizable pixel textures.
+- Keep the mood calmer than the fire/action scenes: stable camera, gentle character gestures, natural pauses, and soft depth of field.
+
+### 5. Character close-up with pixel signage and expressive staging
+- Use a closer, lower camera angle at a storefront or café. Keep the characters large enough to read their faces and body language while retaining the voxel environment behind them.
+- Neon/pixel signage can glow pink, magenta, or warm white; use emissive block geometry and subtle bloom. A small pixel-art icon or heart-shaped graphic can support the scene if it fits the story.
+- Use warm storefront windows as a background light source and a cooler/darker night environment for contrast. Keep the characters' blocky silhouettes and pixel-art facial features intact.
+- Compose two characters facing each other across a table or shared foreground object. Use eye-lines, head tilts, hand gestures, and slight camera push-ins to communicate emotion.
+- Treat all visible words and symbols in the screenshot as examples, not mandatory assets. Never copy text, logos, usernames, or interface overlays unless the user explicitly requests them.
+
+### Shared camera, lighting, and rendering language
+- Make every shot feel like a frame from one continuous cinematic Minecraft short: consistent voxel scale, character proportions, material response, and color grade.
+- Combine cool navy/blue night ambience with warm window/storefront light; use orange firelight or pink neon only when motivated by the scene.
+- Use depth of field selectively: focal character or vehicle stays readable, while distant buildings soften gently. Avoid excessive blur that hides the Minecraft geometry.
+- Favor strong perspective lines, layered foreground/midground/background, and a clear subject hierarchy. Avoid flat, empty streets and repetitive copy-pasted skyscrapers.
+- Preserve crisp block edges and pixel textures. Lighting may be cinematic and realistic, but geometry must still read unmistakably as Minecraft.
+- For vertical 9:16 edits, compose the subject and important signage inside the central safe area; do not crop heads, vehicles, or key text at the frame edges.
+
 ## Workflow
 
 1. Establish the story, duration, aspect ratio, characters, setting, and reference images.
