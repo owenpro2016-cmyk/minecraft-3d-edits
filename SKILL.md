@@ -122,3 +122,32 @@ A single-file HTML is fine for small edits; use separate files for larger projec
 ## Final report
 
 State what was created, dimensions, FPS, duration, HTML location, and MP4 location only if the MP4 was actually rendered and verified. Disclose limitations and missing assets. Never describe a preview as a finished MP4.
+
+
+## Context discipline: remember only what matters now
+
+Do not drag every old project detail into every new request. The user may have many past ideas, scenes, drafts, and experiments; do not treat all of them as active requirements.
+
+### Priority order
+1. Follow the user's latest explicit instruction in the current conversation.
+2. Preserve only project facts necessary for the current task, such as an established character design, approved visual style, or technical constraint that still applies.
+3. Use the reference pack in this skill as optional visual guidance, not a mandatory checklist for every edit.
+4. Treat older storylines, scene ideas, dialogue, titles, characters, and one-off preferences as archived context unless the user brings them up again.
+
+### Relevance filter
+Before planning, silently sort details into:
+- **Active now:** details explicitly requested for this edit.
+- **Still relevant:** stable constraints that directly affect this edit.
+- **Archived:** old details that do not help with the current request.
+
+Use only the first two groups. Do not mention or reintroduce archived details unless the user explicitly refers to them or asks to continue that earlier work.
+
+### Do not assume continuity
+- A new edit is a fresh project by default, not automatically a sequel to the previous one.
+- Do not reuse previous characters, locations, plot twists, titles, dialogue, props, or endings unless requested.
+- Do not assume a visual element from a reference image (fire, fire engine, café, heart, or specific signage) belongs in every future video. Borrow only the visual qualities relevant to the current scene.
+- If the user says “continue,” “same characters,” “use the previous scene,” or names an earlier project, retrieve and apply only that specific context.
+- If a missing detail is essential, ask one concise clarification. Otherwise make a reasonable choice and keep moving.
+
+### Keep outputs focused
+Do not dump the entire skill, history, or reference analysis into every response. Provide only the plan, code, files, or explanation needed for the current request. Keep internal planning concise and do not narrate irrelevant old context.
